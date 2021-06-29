@@ -17,7 +17,7 @@
 (shoots arrows extremely precisely)\
 (has up to **50%** chance* to quickly shot **4** arrows)\
 (has up to **50%** chance* to shot **3** arrows at once) (cannot happen when quick-shot is active)\
-(has up to **75%** chance* to use **Tipped Arrow** instead of regular one)
+(has up to **75%** chance* to use **Tipped Arrow** instead of the regular one)
 
 - **Piglins** may spawn in a group\
 (**1-3** **Piglins** and a leader)\
@@ -30,7 +30,7 @@
 - **Creepers** on explosion may spawn more **Creeperlings**\
 (**66.6%** chance for **0-3** **Creeperlings**) (instead of **0-1** **Creeperling**)
 
-- **Creepers** now take only **10%** od the damage dealth by other **Creepers**
+- **Creepers** now take only **10%** of the damage dealt by other **Creepers**
 
 - **Creeper's** explosion now ignites nearby **Creepers** and **Creeperlings** (make them explode after a few seconds)
 
@@ -62,7 +62,7 @@
 
 - **Bleeding II** is now always applied instead of **Bleeding I**
 
-- whenever you die from **Bleeding** or are killed by a **Zombie** there spawns a special **Zombie** with you head
+- whenever you die from **Bleeding** or are killed by a **Zombie** there spawns a special **Zombie** with your head
 
 - explosions may leave fire behind\
 (up to **100%** chance*)
