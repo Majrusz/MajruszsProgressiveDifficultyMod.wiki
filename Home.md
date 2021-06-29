@@ -15,6 +15,7 @@ Here you can find out exactly how certain aspects work.\
 - Undead Army
 - Treasure Bags
 - End Equipment
+- [Commands](https://github.com/Majrusz/MajruszsProgressiveDifficultyMod/wiki/Commands)
 - [Other features](https://github.com/Majrusz/MajruszsProgressiveDifficultyMod/wiki/Other-features)
 
 ***
