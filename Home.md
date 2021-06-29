@@ -5,10 +5,10 @@ Here you can find out exactly how certain aspects work.
 ***
 
 ### General:
-- Clamped Regional Difficulty
-- Increasing the difficulty level
-- Normal Mode changes
-- Expert Mode changes
-- Master Mode changes
+- [Clamped Regional Difficulty](https://github.com/Majrusz/MajruszsProgressiveDifficultyMod/wiki/Clamped-Regional-Difficulty)
+- [Increasing the difficulty level](https://github.com/Majrusz/MajruszsProgressiveDifficultyMod/wiki/Increasing-the-difficulty-level)
+- [Normal Mode changes](https://github.com/Majrusz/MajruszsProgressiveDifficultyMod/wiki/Normal-Mode-changes)
+- [Expert Mode changes](https://github.com/Majrusz/MajruszsProgressiveDifficultyMod/wiki/Normal-Mode-changes)
+- [Master Mode changes](https://github.com/Majrusz/MajruszsProgressiveDifficultyMod/wiki/Master-Mode-changes)
 
 ***
