@@ -1,6 +1,6 @@
 ***
 
-List of commands:
+### List of commands:
 - **/currentgamestate**\
 (shows current mode)
 - **/gamestate <mode>**\
