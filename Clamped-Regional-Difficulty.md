@@ -1,4 +1,4 @@
-# Clamped Regional Difficulty
+***
 
 This mod is based on the [Clamped Regional Difficulty](https://minecraft.fandom.com/wiki/Difficulty) from Minecraft with a few minor changes.\
 In general Clamped Regional Difficulty is a value between 0.0 and 1.0, which depends on:
