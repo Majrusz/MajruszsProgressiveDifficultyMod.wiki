@@ -1,6 +1,7 @@
 # Welcome to Majrusz's Progressive Difficulty Mod wiki!
 
-Here you can find out exactly how certain aspects work.
+Here you can find out exactly how certain aspects work.\
+**The wiki is not finished yet.**
 
 ***
 
@@ -10,5 +11,9 @@ Here you can find out exactly how certain aspects work.
 - [Normal Mode changes](https://github.com/Majrusz/MajruszsProgressiveDifficultyMod/wiki/Normal-Mode-changes)
 - [Expert Mode changes](https://github.com/Majrusz/MajruszsProgressiveDifficultyMod/wiki/Normal-Mode-changes)
 - [Master Mode changes](https://github.com/Majrusz/MajruszsProgressiveDifficultyMod/wiki/Master-Mode-changes)
+- Bleeding
+- Undead Army
+- Treasure Bags
+- End Equipment
 
 ***
