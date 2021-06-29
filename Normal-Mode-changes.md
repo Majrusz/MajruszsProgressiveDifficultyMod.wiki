@@ -3,11 +3,11 @@
 ### Normal Mode changes:
 
 - **Skeletons** may spawn in a group\
-(**1-3** skeletons and leader)\
+(**1-3** **Skeletons** and a leader)\
 (up to **25%** chance*)
 
 - **Zombies** may spawn in a group\
-(**1-3** zombies and leader)\
+(**1-3** **Zombies** and a leader)\
 (up to **25%** chance*)
 
 - **Creepers** may spawn with a negative effect\
