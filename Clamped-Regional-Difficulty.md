@@ -17,6 +17,6 @@ The final value still cannot be higher than **1.0** though.
 ***
 
 Certain features in mod depend on that value and scale their chances, factors, etc.\
-This means that **0.0** makes all the chances impossible to happen and **0.5** halves the chances.
+This means that Clamped Regional Difficulty equal **0.0** makes all the chances impossible to happen and **0.5** halves the chances.
 
 ***
