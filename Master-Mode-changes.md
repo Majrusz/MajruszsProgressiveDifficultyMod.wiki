@@ -11,16 +11,19 @@
 (at night the bonus is doubled to **80%**)\
 (works on monsters from other mods)
 
-- **Phantom** and new **End Keeper** spawn naturally near new structures
+- **Phantoms** spawn naturally near new end structures
 
-- **Elite Skeleton** may spawn in a group\
+- **Phantoms** may inflict **Levitation**\
+(up to **50%** chance*)
+
+- **Elite Skeletons** may spawn in a group\
 (**1-7** **Elite Skeletons** and a leader)\
 (up to **25%** chance*)
 
-- **Enderman** may teleport target on hit\
+- **Endermans** may teleport target on hit\
 (up to **50%** chance*)
 
-- **Shulker** may inflict **Blindness** effect\
+- **Shulkers** may inflict **Blindness** effect\
 (up to **50%** chance*)
 
 - **Creepers** on explosion may spawn more **Creeperlings**\
