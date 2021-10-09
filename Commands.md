@@ -1,24 +1,42 @@
 ***
 
 ### List of commands:
-- **/currentgamestate**\
+- **/gamestage** (or **/gamestate**)\
 (shows current mode)
-- **/gamestate <mode>**\
+
+- **/gamestage \<mode\>** (or **/gamestate \<mode\>**)\
 (changes the mode to the given one)\
 (requires OP privileges)
-- **/clampedregionaldifficulty** AND **/crd**\
+
+- **/clampedregionaldifficulty** (or **/crd**)\
 (shows current clamped regional difficulty (with extra modifiers))
-- **/undead_army stop**\
-(stops the raid at the player's location)\
+
+- **/undeadarmy stop \[position or player\]**\
+(stops the raid at given position)\
 (requires OP privileges)
-- **/undead_army highlight**\
-(highlights all Undead Army entities)\
+
+- **/undeadarmy start \[position or player\]**\
+(starts the Undead Army at given position)\
 (requires OP privileges)
-- **/undead_army undead_left**\
-(returns how many Undead Army entities are left)\
+
+- **/undeadarmy start \<direction\> \[position or player\]**\
+(starts the Undead Army at given position that will come from given direction)\
 (requires OP privileges)
-- **/undead_army kill_all**\
-(kills all Undead Army entities and starts next wave)\
+
+- **/undeadarmy highlight \[position or player\]**\
+(highlights all Undead Army mobs)\
+(requires OP privileges)
+
+- **/undeadarmy undeadleft \[position or player\]**\
+(prints how many Undead Army mobs are left)\
+(requires OP privileges)
+
+- **/undeadarmy killall \[position or player\]**\
+(kills all Undead Army mobs and starts the next wave)\
+(requires OP privileges)
+
+- **/treasurebag reset \[player\]**\
+(resets 'possible loot' progress for given player)\
 (requires OP privileges)
 
 ***
