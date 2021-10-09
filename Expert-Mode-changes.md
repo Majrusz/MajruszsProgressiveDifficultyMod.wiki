@@ -13,11 +13,13 @@
 
 - **[Illusioner](https://minecraft.fandom.com/wiki/Illusioner)** and **[Giant](https://minecraft.fandom.com/wiki/Giant)** spawn naturally during the night
 
-- new **Elite Skeleton** spawn naturally during the night\
+- new **Elite Skeleton** spawns naturally during the night\
 (shoots arrows extremely precisely)\
 (has up to **50%** chance* to quickly shot **4** arrows)\
 (has up to **50%** chance* to shot **3** arrows at once) (cannot happen when quick-shot is active)\
 (has up to **75%** chance* to use **Tipped Arrow** instead of the regular one)
+
+- new **Tank** spawns naturally during the night
 
 - **Piglins** may spawn in a group\
 (**1-3** **Piglins** and a leader)\
