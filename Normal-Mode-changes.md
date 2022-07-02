@@ -6,7 +6,7 @@
 (**1-3** **Skeletons** and a leader)\
 (up to **25%** chance*)
 
-- **Zombies** may spawn in a group\
+- **Zombies** may spawn in a group underground (with mining tools)\
 (**1-3** **Zombies** and a leader)\
 (up to **25%** chance*)
 
@@ -20,7 +20,7 @@
 - **Creepers** explode when the player is not far behind the wall
 
 - **Creepers** on explosion may spawn **Creeperling** (new, smaller version of **Creeper**)\
-(**66.6%** chance for **0-1** Creeperling)
+(**66.6%** chance for **1-2** Creeperling)
 
 - fall damage causes **Slowness** and **Nausea**\
 (effects duration and amplifier depend on fall damage)
@@ -45,7 +45,7 @@
 (up to **50%** chance*)\
 (**-10%** chance for each armor piece equipped*)
 
-- you receive a **Fisherman Treasure Bag** for every **20** items you fished
+- you receive a **Angler Treasure Bag** for every **20** items you fished
 
 - all explosions are now up to **2** times bigger*
 
